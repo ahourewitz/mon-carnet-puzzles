@@ -1976,5 +1976,680 @@
     "notes": "",
     "sourcePage": 55,
     "sourceDocument": "Puzzle liste-8.pdf"
+  },
+  {
+    "id": "pdf-113",
+    "title": "Cosy Home",
+    "brand": "Olléo",
+    "author": "Elisabeth Dorrian",
+    "themes": [
+      "Hiver"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/113.webp",
+    "notes": "",
+    "sourcePage": 56,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-114",
+    "title": "Romantic Garden",
+    "brand": "Olléo",
+    "author": "Louise Gobinet",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/114.webp",
+    "notes": "",
+    "sourcePage": 56,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-115",
+    "title": "Winter Treats",
+    "brand": "Olléo",
+    "author": "Florine Le Richon",
+    "themes": [
+      "Noël"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/115.webp",
+    "notes": "",
+    "sourcePage": 57,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-116",
+    "title": "Moments félins",
+    "brand": "Elewhite",
+    "author": "Juan",
+    "themes": [
+      "Toute l’année"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/116.webp",
+    "notes": "",
+    "sourcePage": 57,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-117",
+    "title": "Bibliothèque de champignons",
+    "brand": "Reverie Puzzle",
+    "author": "Rose Skelton",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/117.webp",
+    "notes": "",
+    "sourcePage": 58,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-118",
+    "title": "Coffret Chats",
+    "brand": "Magnolia",
+    "author": "Seul Gym",
+    "themes": [
+      "Toute l’année"
+    ],
+    "piecesLabel": "4 × 260",
+    "piecesTotal": 1040,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/118.webp",
+    "notes": "",
+    "sourcePage": 58,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-119",
+    "title": "ça sautille partout",
+    "brand": "Galison",
+    "author": "Jenny Miriam",
+    "themes": [
+      "Pâques"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/119.webp",
+    "notes": "",
+    "sourcePage": 59,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-120",
+    "title": "Noël rose",
+    "brand": "Villager",
+    "author": "Rachel Lyon",
+    "themes": [
+      "Noël"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/120.webp",
+    "notes": "",
+    "sourcePage": 59,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-121",
+    "title": "Treehouse café",
+    "brand": "Elewhite",
+    "author": "Kayla Gao",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/121.webp",
+    "notes": "",
+    "sourcePage": 60,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-122",
+    "title": "Happy Halloween",
+    "brand": "La Pauz",
+    "author": "Martina Brancato",
+    "themes": [
+      "Halloween"
+    ],
+    "piecesLabel": "99",
+    "piecesTotal": 99,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/122.webp",
+    "notes": "",
+    "sourcePage": 60,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-123",
+    "title": "Mon lieu préféré : Le café à chats",
+    "brand": "Pieces & Peace",
+    "author": "Cynthia Frenetts",
+    "themes": [
+      "Toute l’année"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/123.webp",
+    "notes": "",
+    "sourcePage": 61,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-124",
+    "title": "Afternoon Tea",
+    "brand": "Galison",
+    "author": "Victoria Ball",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/124.webp",
+    "notes": "",
+    "sourcePage": 61,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-125",
+    "title": "Ghost Town",
+    "brand": "Pieces & Peace",
+    "author": "Eva Jael",
+    "themes": [
+      "Halloween"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/125.webp",
+    "notes": "",
+    "sourcePage": 62,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-126",
+    "title": "Spring Street",
+    "brand": "Galison",
+    "author": "Joy Laforme",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/126.webp",
+    "notes": "",
+    "sourcePage": 62,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-127",
+    "title": "Autumn in the Neighborhood",
+    "brand": "Galison",
+    "author": "Joy Laforme",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/127.webp",
+    "notes": "",
+    "sourcePage": 63,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-128",
+    "title": "Cherry Lane Blossoms",
+    "brand": "Galison",
+    "author": "Sabina Fenn",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/128.webp",
+    "notes": "",
+    "sourcePage": 63,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-129",
+    "title": "Main Street Books",
+    "brand": "Galison",
+    "author": "Anne Bentley",
+    "themes": [
+      "Toute l’année"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/129.webp",
+    "notes": "",
+    "sourcePage": 64,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-130",
+    "title": "Embrace the Cycles",
+    "brand": "Incantation & Co",
+    "author": "Louise",
+    "themes": [
+      "Hiver"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/130.webp",
+    "notes": "",
+    "sourcePage": 64,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-131",
+    "title": "Hibernate the winter away",
+    "brand": "Incantation & Co",
+    "author": "Louise",
+    "themes": [
+      "Hiver"
+    ],
+    "piecesLabel": "99",
+    "piecesTotal": 99,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/131.webp",
+    "notes": "",
+    "sourcePage": 65,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-132",
+    "title": "Let your spirit wander",
+    "brand": "Incantation & Co",
+    "author": "Louise",
+    "themes": [
+      "Hiver"
+    ],
+    "piecesLabel": "99",
+    "piecesTotal": 99,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/132.webp",
+    "notes": "",
+    "sourcePage": 65,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-133",
+    "title": "Falls Hollow",
+    "brand": "Galison",
+    "author": "Joy Laforme",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/133.webp",
+    "notes": "",
+    "sourcePage": 66,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-134",
+    "title": "Spooky Village",
+    "brand": "Galison",
+    "author": "Joy Laforme",
+    "themes": [
+      "Halloween"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/134.webp",
+    "notes": "",
+    "sourcePage": 66,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-135",
+    "title": "Ofrenda del Día de Muertos",
+    "brand": "Galison",
+    "author": "Marisol Ortega",
+    "themes": [
+      "Halloween"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/135.webp",
+    "notes": "",
+    "sourcePage": 67,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-136",
+    "title": "Book Nook",
+    "brand": "Villager",
+    "author": "Tara Younggren",
+    "themes": [
+      "Hiver"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/136.webp",
+    "notes": "",
+    "sourcePage": 67,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-137",
+    "title": "Pool Party",
+    "brand": "Villager",
+    "author": "Sabina Fenn",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "250",
+    "piecesTotal": 250,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/137.webp",
+    "notes": "",
+    "sourcePage": 68,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-138",
+    "title": "Camp Canadiana",
+    "brand": "Villager",
+    "author": "Emily Kuang",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "250",
+    "piecesTotal": 250,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/138.webp",
+    "notes": "",
+    "sourcePage": 68,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-139",
+    "title": "Treetop Hideout",
+    "brand": "Villager",
+    "author": "Tara Younggren",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "250",
+    "piecesTotal": 250,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/139.webp",
+    "notes": "",
+    "sourcePage": 69,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-140",
+    "title": "Les commères",
+    "brand": "Trevell",
+    "author": "Marion Brouillon",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "99",
+    "piecesTotal": 99,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/140.webp",
+    "notes": "",
+    "sourcePage": 69,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-141",
+    "title": "Cosy Homme",
+    "brand": "La Pauz",
+    "author": "Megan Shumway",
+    "themes": [
+      "Hiver"
+    ],
+    "piecesLabel": "99",
+    "piecesTotal": 99,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/141.webp",
+    "notes": "",
+    "sourcePage": 70,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-142",
+    "title": "Saison des amours",
+    "brand": "Trevell",
+    "author": "Marion Brouillon",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "99",
+    "piecesTotal": 99,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/142.webp",
+    "notes": "",
+    "sourcePage": 70,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-143",
+    "title": "Saturday Night",
+    "brand": "La Pauz",
+    "author": "Laura El",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "99",
+    "piecesTotal": 99,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/143.webp",
+    "notes": "",
+    "sourcePage": 71,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-144",
+    "title": "Whiskers of Autumn",
+    "brand": "Galison",
+    "author": "Dawn Cooper",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/144.webp",
+    "notes": "",
+    "sourcePage": 71,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-145",
+    "title": "Port de Soller",
+    "brand": "Pieces & Peace",
+    "author": "Simply Katy",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "500",
+    "piecesTotal": 500,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/145.webp",
+    "notes": "",
+    "sourcePage": 72,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-146",
+    "title": "Lepidopterist’s Greenhouse",
+    "brand": "Reverie Puzzle",
+    "author": "Ailee Marie",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/146.webp",
+    "notes": "",
+    "sourcePage": 72,
+    "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-147",
+    "title": "My Little Shop",
+    "brand": "Pieces & Peace",
+    "author": "Heln",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/147.webp",
+    "notes": "",
+    "sourcePage": 73,
+    "sourceDocument": "Puzzle liste-9.pdf"
   }
 ]

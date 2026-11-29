@@ -9,7 +9,7 @@ import { brandKey } from "./brands";
 // The PDF uses a few abbreviated or misspelled brand names for the same publisher.
 const sqlBrand=(value:string)=>{
   const key=`replace(replace(replace(replace(lower(trim(${value})),' ',''),'é','e'),'è','e'),'ê','e')`;
-  return `(CASE ${key} WHEN 'pieces&piece' THEN 'pieces&peace' WHEN 'reverie' THEN 'reveriepuzzle' ELSE ${key} END)`;
+  return `(CASE ${key} WHEN 'pieces&piece' THEN 'pieces&peace' WHEN 'reverie' THEN 'reveriepuzzle' WHEN 'encantation&co' THEN 'incantation&co' WHEN 'encanto&co' THEN 'incantation&co' ELSE ${key} END)`;
 };
 const matchingBrand=`${sqlBrand("brand")}=?`;
 export async function readCollection(ownerId:string):Promise<Puzzle[]>{
