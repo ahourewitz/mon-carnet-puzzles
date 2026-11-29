@@ -176,22 +176,6 @@
     "themes": []
   },
   {
-    "id": "pdf-13",
-    "title": "Tangled",
-    "brand": "Schmidt",
-    "author": "Thomas Kinkade",
-    "piecesLabel": "1000",
-    "piecesTotal": 1000,
-    "status": "todo",
-    "completionDate": null,
-    "datePrecision": "month",
-    "purchasedAt": null,
-    "imageUrl": "/puzzles/13.webp",
-    "notes": "",
-    "sourcePage": 7,
-    "themes": []
-  },
-  {
     "id": "pdf-14",
     "title": "The Aristocats",
     "brand": "Schmidt",
@@ -205,22 +189,6 @@
     "imageUrl": "/puzzles/14.webp",
     "notes": "",
     "sourcePage": 7,
-    "themes": []
-  },
-  {
-    "id": "pdf-19",
-    "title": "Geppetto’s Pinocchio",
-    "brand": "Schmidt",
-    "author": "Thomas Kinkade",
-    "piecesLabel": "1000",
-    "piecesTotal": 1000,
-    "status": "todo",
-    "completionDate": null,
-    "datePrecision": "month",
-    "purchasedAt": null,
-    "imageUrl": "/puzzles/19.webp",
-    "notes": "",
-    "sourcePage": 10,
     "themes": []
   },
   {
@@ -1675,16 +1643,16 @@
     "themes": [
       "Toute l’année"
     ],
-    "piecesLabel": "1000",
-    "piecesTotal": 1000,
+    "piecesLabel": "500",
+    "piecesTotal": 500,
     "status": "todo",
     "completionDate": null,
     "datePrecision": "unknown",
     "purchasedAt": null,
     "imageUrl": "/puzzles/97.webp",
     "notes": "",
-    "sourcePage": 48,
-    "sourceDocument": "Puzzle liste-8.pdf"
+    "sourcePage": 47,
+    "sourceDocument": "Puzzle liste-10.pdf"
   },
   {
     "id": "pdf-98",

@@ -1,6 +1,6 @@
 // Keep these revisions aligned with the browser database version. They let an
 // older collection receive only new additions, without restoring deleted items.
-export const SEED_REVISION = 11;
+export const SEED_REVISION = 12;
 
 const additions = [
   { revision: 2, first: 22, last: 26 },
@@ -34,7 +34,16 @@ export function seedCompletionIdsUpdatedAfter(revision: number): Set<string> {
   return new Set(completionUpdates.filter(update => update.revision > revision).flatMap(update => update.ids));
 }
 
-// The owner explicitly removed these titles from the collection in revision 5.
+// Change the old imported count only; preserve any other count entered by the owner.
+const pieceUpdates = [
+  { revision: 12, id: "pdf-97", oldLabel: "1000", oldTotal: 1000 },
+];
+
+export function seedPieceUpdatesAfter(revision: number) {
+  return pieceUpdates.filter(update => update.revision > revision);
+}
+
+// Removed titles are archived before they disappear from the collection.
 const removals = [
   { revision: 5, id: "pdf-12", title: "Lady and Trump", brand: "Schmidt" },
   { revision: 5, id: "pdf-15", title: "The Little Mermaid", brand: "Schmidt" },
@@ -42,6 +51,8 @@ const removals = [
   { revision: 5, id: "pdf-17", title: "Beauty and the Beast Dancing in the moonlight", brand: "Schmidt" },
   { revision: 5, id: "pdf-18", title: "Mickey and Minnie Sweetheart Cove", brand: "Schmidt" },
   { revision: 5, id: "pdf-20", title: "101 Dalmatians", brand: "Schmidt" },
+  { revision: 12, id: "pdf-13", title: "Tangled", brand: "Schmidt" },
+  { revision: 12, id: "pdf-19", title: "Geppetto’s Pinocchio", brand: "Schmidt" },
 ];
 
 export function seedRemovalsAfter(revision: number) {

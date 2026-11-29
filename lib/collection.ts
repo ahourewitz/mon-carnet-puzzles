@@ -4,7 +4,7 @@ import { getDb } from "../db";
 import { collections,puzzles } from "../db/schema";
 import seed from "../db/seed.json";
 import type { Puzzle } from "./puzzle";
-import { SEED_REVISION,seedIdsAddedAfter,seedCompletionIdsUpdatedAfter,seedRemovalsAfter } from "./seed-updates";
+import { SEED_REVISION,seedIdsAddedAfter,seedCompletionIdsUpdatedAfter,seedPieceUpdatesAfter,seedRemovalsAfter } from "./seed-updates";
 import { brandKey } from "./brands";
 // The PDF uses a few abbreviated or misspelled brand names for the same publisher.
 const sqlBrand=(value:string)=>{
@@ -43,6 +43,12 @@ export async function readCollection(ownerId:string):Promise<Puzzle[]>{
       for(const p of seed.filter(item=>completionIds.has(item.id))){
         // Update the status and an unspecified date; preserve an owner's recorded date.
         statements.push(binding.prepare("UPDATE puzzles SET status='done',completion_date=?,date_precision=?,updated_at=? WHERE owner_id=? AND collection_type='owned' AND EXISTS (SELECT 1 FROM collections WHERE owner_id=? AND seed_revision<?) AND (id=? OR (NOT EXISTS (SELECT 1 FROM puzzles WHERE owner_id=? AND id=? AND collection_type='owned') AND lower(trim(title))=lower(trim(?)) AND lower(trim(brand))=lower(trim(?)) AND 1=(SELECT count(*) FROM puzzles WHERE owner_id=? AND collection_type='owned' AND lower(trim(title))=lower(trim(?)) AND lower(trim(brand))=lower(trim(?))))) AND NOT (status='done' AND date_precision IN ('day','month') AND completion_date IS NOT NULL)").bind(p.completionDate,p.datePrecision,now,ownerId,ownerId,SEED_REVISION,p.id,ownerId,p.id,p.title,p.brand,ownerId,p.title,p.brand));
+      }
+      for(const update of seedPieceUpdatesAfter(initialized.seedRevision)){
+        const p=seed.find(item=>item.id===update.id);
+        if(!p)continue;
+        // Only replace the original imported value; retain a personal correction.
+        statements.push(binding.prepare("UPDATE puzzles SET pieces_label=?,pieces_total=?,updated_at=? WHERE owner_id=? AND collection_type='owned' AND pieces_label=? AND pieces_total=? AND EXISTS (SELECT 1 FROM collections WHERE owner_id=? AND seed_revision<?) AND (id=? OR (NOT EXISTS (SELECT 1 FROM puzzles WHERE owner_id=? AND id=? AND collection_type='owned') AND lower(trim(title))=lower(trim(?)) AND lower(trim(brand))=lower(trim(?)) AND 1=(SELECT count(*) FROM puzzles WHERE owner_id=? AND collection_type='owned' AND lower(trim(title))=lower(trim(?)) AND lower(trim(brand))=lower(trim(?)))))").bind(p.piecesLabel,p.piecesTotal,now,ownerId,update.oldLabel,update.oldTotal,ownerId,SEED_REVISION,p.id,ownerId,p.id,p.title,p.brand,ownerId,p.title,p.brand));
       }
       const removals=seedRemovalsAfter(initialized.seedRevision);
       if(removals.length){

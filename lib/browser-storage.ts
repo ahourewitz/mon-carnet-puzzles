@@ -1,7 +1,7 @@
 import seed from "../db/seed.json";
 import { puzzleInput, type Puzzle } from "./puzzle";
 import type { BrowserStorage } from "./storage-types";
-import { SEED_REVISION,seedIdsAddedAfter,seedCompletionIdsUpdatedAfter,seedRemovalsAfter } from "./seed-updates";
+import { SEED_REVISION,seedIdsAddedAfter,seedCompletionIdsUpdatedAfter,seedPieceUpdatesAfter,seedRemovalsAfter } from "./seed-updates";
 import { seedThemesFor } from "./themes";
 import { brandKey } from "./brands";
 
@@ -83,6 +83,18 @@ function openDatabase(): Promise<IDBDatabase> {
             const datePrecision=keepDate?row.datePrecision:reference.datePrecision;
             if(row.status!=="done"||row.completionDate!==completionDate||row.datePrecision!==datePrecision){
               Object.assign(row,{status:"done",completionDate,datePrecision,updatedAt:now});
+              puzzles.put(row);
+            }
+          }
+          for(const update of seedPieceUpdatesAfter(event.oldVersion)){
+            const reference=initial.find(puzzle=>puzzle.id===update.id);
+            if(!reference)continue;
+            const direct=rows.find(row=>row.id===reference.id&&row.collectionType==="owned");
+            const matches=direct?[direct]:rows.filter(row=>row.collectionType==="owned"&&identity(row)===identity(reference));
+            if(matches.length!==1)continue;
+            const row=matches[0];
+            if(row.piecesLabel===update.oldLabel&&row.piecesTotal===update.oldTotal){
+              Object.assign(row,{piecesLabel:reference.piecesLabel,piecesTotal:reference.piecesTotal,updatedAt:now});
               puzzles.put(row);
             }
           }
