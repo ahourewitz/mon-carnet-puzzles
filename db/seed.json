@@ -2619,5 +2619,44 @@
     "notes": "",
     "sourcePage": 73,
     "sourceDocument": "Puzzle liste-9.pdf"
+  },
+  {
+    "id": "pdf-148",
+    "title": "Librairie émeraude",
+    "brand": "Villager",
+    "author": "Tara Younggren",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/148.webp",
+    "notes": "",
+    "sourcePage": 72,
+    "sourceDocument": "Puzzle liste-11.pdf"
+  },
+  {
+    "id": "pdf-149",
+    "title": "Ville en fleurs",
+    "brand": "Villager",
+    "author": "Ginger Deverell",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/149.webp",
+    "notes": "",
+    "sourcePage": 73,
+    "sourceDocument": "Puzzle liste-11.pdf"
   }
 ]
