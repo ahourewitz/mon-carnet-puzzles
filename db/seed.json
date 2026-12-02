@@ -2658,5 +2658,160 @@
     "notes": "",
     "sourcePage": 73,
     "sourceDocument": "Puzzle liste-11.pdf"
+  },
+  {
+    "id": "pdf-150",
+    "title": "The Cozy Bean Café",
+    "brand": "Holiyay",
+    "author": "Laura Lhuillier",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/150.webp",
+    "notes": "",
+    "sourcePage": 73,
+    "sourceDocument": "Puzzle liste-12.pdf"
+  },
+  {
+    "id": "pdf-151",
+    "title": "Hanging Out",
+    "brand": "Holiyay",
+    "author": "Chiara Celini",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/151.webp",
+    "notes": "",
+    "sourcePage": 74,
+    "sourceDocument": "Puzzle liste-12.pdf"
+  },
+  {
+    "id": "pdf-152",
+    "title": "Dream Library",
+    "brand": "Villager",
+    "author": "Tara Younggren",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/152.webp",
+    "notes": "",
+    "sourcePage": 74,
+    "sourceDocument": "Puzzle liste-12.pdf"
+  },
+  {
+    "id": "pdf-153",
+    "title": "Chroniques des Cafés : Vienne",
+    "brand": "Parma Puzzle",
+    "author": "Guilian Lan",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "321",
+    "piecesTotal": 321,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/153.webp",
+    "notes": "",
+    "sourcePage": 75,
+    "sourceDocument": "Puzzle liste-12.pdf"
+  },
+  {
+    "id": "pdf-154",
+    "title": "Witch Christmas Hamlet",
+    "brand": "La Pauz",
+    "author": "Folala",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "280",
+    "piecesTotal": 280,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/154.webp",
+    "notes": "",
+    "sourcePage": 75,
+    "sourceDocument": "Puzzle liste-12.pdf"
+  },
+  {
+    "id": "pdf-155",
+    "title": "Witch Sweet Hut",
+    "brand": "La Pauz",
+    "author": "Folala",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "280",
+    "piecesTotal": 280,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/155.webp",
+    "notes": "",
+    "sourcePage": 76,
+    "sourceDocument": "Puzzle liste-12.pdf"
+  },
+  {
+    "id": "pdf-156",
+    "title": "Catmint Bookshop",
+    "brand": "Holiyay",
+    "author": "Anaïs Sanchez",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/156.webp",
+    "notes": "",
+    "sourcePage": 76,
+    "sourceDocument": "Puzzle liste-12.pdf"
+  },
+  {
+    "id": "pdf-157",
+    "title": "Golden Finds",
+    "brand": "Holiyay",
+    "author": "Chiara Celini",
+    "themes": [
+      "Toute l’année"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/157.webp",
+    "notes": "",
+    "sourcePage": 77,
+    "sourceDocument": "Puzzle liste-12.pdf"
   }
 ]

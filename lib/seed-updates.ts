@@ -1,6 +1,6 @@
 // Keep these revisions aligned with the browser database version. They let an
 // older collection receive only new additions, without restoring deleted items.
-export const SEED_REVISION = 13;
+export const SEED_REVISION = 14;
 
 const additions = [
   { revision: 2, first: 22, last: 26 },
@@ -12,6 +12,7 @@ const additions = [
   { revision: 10, first: 76, last: 112 },
   { revision: 11, first: 113, last: 147 },
   { revision: 13, first: 148, last: 149 },
+  { revision: 14, first: 150, last: 157 },
 ];
 
 export function seedIdsAddedAfter(revision: number): Set<string> {
