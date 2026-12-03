@@ -2813,5 +2813,64 @@
     "notes": "",
     "sourcePage": 77,
     "sourceDocument": "Puzzle liste-12.pdf"
+  },
+  {
+    "id": "pdf-158",
+    "title": "Douce lecture",
+    "brand": "Trevell",
+    "author": "Anaïs Sanchez",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/158.webp",
+    "notes": "",
+    "sourcePage": 77,
+    "sourceDocument": "Puzzle liste-13.pdf"
+  },
+  {
+    "id": "pdf-159",
+    "title": "Mercredi après-midi",
+    "brand": "Trevell",
+    "author": "Marion Brouillon",
+    "themes": [
+      "Automne"
+    ],
+    "piecesLabel": "1000",
+    "piecesTotal": 1000,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/159.webp",
+    "notes": "",
+    "sourcePage": 78,
+    "sourceDocument": "Puzzle liste-13.pdf"
+  },
+  {
+    "id": "pdf-160",
+    "title": "Petits bonheurs",
+    "brand": "Trevell",
+    "author": "Anaïs Sanchez",
+    "themes": [
+      "Printemps",
+      "Été"
+    ],
+    "piecesLabel": "99",
+    "piecesTotal": 99,
+    "status": "todo",
+    "completionDate": null,
+    "datePrecision": "unknown",
+    "purchasedAt": null,
+    "imageUrl": "/puzzles/160.webp",
+    "notes": "",
+    "sourcePage": 78,
+    "sourceDocument": "Puzzle liste-13.pdf"
   }
 ]
