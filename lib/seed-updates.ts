@@ -1,6 +1,6 @@
 // Keep these revisions aligned with the browser database version. They let an
 // older collection receive only new additions, without restoring deleted items.
-export const SEED_REVISION = 15;
+export const SEED_REVISION = 16;
 
 const additions = [
   { revision: 2, first: 22, last: 26 },
@@ -44,6 +44,24 @@ const pieceUpdates = [
 
 export function seedPieceUpdatesAfter(revision: number) {
   return pieceUpdates.filter(update => update.revision > revision);
+}
+
+// Update the PDF's previous theme only if the owner has not changed it.
+const themeUpdates = [
+  { revision: 16, id: "pdf-136", oldThemes: ["Hiver"] },
+  { revision: 16, id: "pdf-28", oldThemes: ["Printemps"] },
+  { revision: 16, id: "pdf-130", oldThemes: ["Hiver"] },
+  { revision: 16, id: "pdf-83", oldThemes: ["Noël"] },
+  { revision: 16, id: "pdf-45", oldThemes: ["Printemps"] },
+  { revision: 16, id: "pdf-33", oldThemes: ["Halloween"] },
+  { revision: 16, id: "pdf-39", oldThemes: ["Hiver", "Printemps"] },
+  { revision: 16, id: "pdf-92", oldThemes: ["Hiver"] },
+  { revision: 16, id: "pdf-154", oldThemes: ["Automne"] },
+  { revision: 16, id: "pdf-29", oldThemes: ["Halloween"] },
+];
+
+export function seedThemeUpdatesAfter(revision: number) {
+  return themeUpdates.filter(update => update.revision > revision);
 }
 
 // Removed titles are archived before they disappear from the collection.

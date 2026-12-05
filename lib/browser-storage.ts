@@ -1,7 +1,7 @@
 import seed from "../db/seed.json";
 import { puzzleInput, type Puzzle } from "./puzzle";
 import type { BrowserStorage } from "./storage-types";
-import { SEED_REVISION,seedIdsAddedAfter,seedCompletionIdsUpdatedAfter,seedPieceUpdatesAfter,seedRemovalsAfter } from "./seed-updates";
+import { SEED_REVISION,seedIdsAddedAfter,seedCompletionIdsUpdatedAfter,seedPieceUpdatesAfter,seedThemeUpdatesAfter,seedRemovalsAfter } from "./seed-updates";
 import { seedThemesFor } from "./themes";
 import { brandKey } from "./brands";
 
@@ -95,6 +95,20 @@ function openDatabase(): Promise<IDBDatabase> {
             const row=matches[0];
             if(row.piecesLabel===update.oldLabel&&row.piecesTotal===update.oldTotal){
               Object.assign(row,{piecesLabel:reference.piecesLabel,piecesTotal:reference.piecesTotal,updatedAt:now});
+              puzzles.put(row);
+            }
+          }
+          for(const update of seedThemeUpdatesAfter(event.oldVersion)){
+            const reference=initial.find(puzzle=>puzzle.id===update.id);
+            if(!reference)continue;
+            const direct=rows.find(row=>row.id===reference.id&&row.collectionType==="owned");
+            const matches=direct?[direct]:rows.filter(row=>row.collectionType==="owned"&&identity(row)===identity(reference));
+            if(matches.length!==1)continue;
+            const row=matches[0];
+            const oldThemes=update.oldThemes.map(normalized).sort();
+            const currentThemes=Array.isArray(row.themes)?row.themes.map(normalized).sort():[];
+            if(currentThemes.length===oldThemes.length&&currentThemes.every((theme,i)=>theme===oldThemes[i])){
+              Object.assign(row,{themes:[...reference.themes],updatedAt:now});
               puzzles.put(row);
             }
           }

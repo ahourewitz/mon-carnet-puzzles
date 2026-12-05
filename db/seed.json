@@ -335,7 +335,8 @@
     "sourcePage": 1,
     "sourceDocument": "Puzzle liste.pdf",
     "themes": [
-      "Printemps"
+      "Printemps",
+      "Été"
     ]
   },
   {
@@ -354,7 +355,7 @@
     "sourcePage": 2,
     "sourceDocument": "Puzzle liste.pdf",
     "themes": [
-      "Halloween"
+      "Automne"
     ]
   },
   {
@@ -430,7 +431,7 @@
     "sourcePage": 4,
     "sourceDocument": "Puzzle liste.pdf",
     "themes": [
-      "Halloween"
+      "Automne"
     ]
   },
   {
@@ -544,8 +545,7 @@
     "sourcePage": 7,
     "sourceDocument": "Puzzle liste.pdf",
     "themes": [
-      "Hiver",
-      "Printemps"
+      "Toute l’année"
     ]
   },
   {
@@ -657,7 +657,8 @@
     "sourcePage": 22,
     "sourceDocument": "Puzzle liste-3.pdf",
     "themes": [
-      "Printemps"
+      "Printemps",
+      "Été"
     ]
   },
   {
@@ -1373,7 +1374,7 @@
     "brand": "Olléo",
     "author": "Louise Gobinet",
     "themes": [
-      "Noël"
+      "Hiver"
     ],
     "piecesLabel": "99",
     "piecesTotal": 99,
@@ -1545,7 +1546,7 @@
     "brand": "Galison",
     "author": "Laura Watkins",
     "themes": [
-      "Hiver"
+      "Noël"
     ],
     "piecesLabel": "500",
     "piecesTotal": 500,
@@ -2279,7 +2280,7 @@
     "brand": "Incantation & Co",
     "author": "Louise",
     "themes": [
-      "Hiver"
+      "Noël"
     ],
     "piecesLabel": "1000",
     "piecesTotal": 1000,
@@ -2393,7 +2394,7 @@
     "brand": "Villager",
     "author": "Tara Younggren",
     "themes": [
-      "Hiver"
+      "Automne"
     ],
     "piecesLabel": "1000",
     "piecesTotal": 1000,
@@ -2743,7 +2744,7 @@
     "brand": "La Pauz",
     "author": "Folala",
     "themes": [
-      "Automne"
+      "Noël"
     ],
     "piecesLabel": "280",
     "piecesTotal": 280,
